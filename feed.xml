@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>My Locksmith Pro - Auto Locksmith News</title>
+    <link>https://{username}.github.io/{repo}</link>
+    <description>Latest auto locksmith news and tips from My Locksmith Pro in Myrtle Beach, SC.</description>
+    <language>en-us</language>
+    <lastBuildDate>Tue, 05 May 2026 17:45:15 GMT</lastBuildDate>
+    <atom:link href="https://{username}.github.io/{repo}/feed.xml" rel="self" type="application/rss+xml"/>
+    <managingEditor>info@mylocksmithpro.com (My Locksmith Pro)</managingEditor>
+    <webMaster>info@mylocksmithpro.com (My Locksmith Pro)</webMaster>
+    
+  </channel>
+</rss>
